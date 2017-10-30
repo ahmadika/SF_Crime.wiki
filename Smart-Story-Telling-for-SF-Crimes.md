@@ -17,3 +17,4 @@ This plot is basically the combination of both previous plots in one figure. For
 D. Map of SF Showing the Location of Crimes and Their Crime Category:
 Here we are showing top 100 rows of crimes on SF Map. By clicking on each crime, you see the category of the crime as well. This map will be very useful to know which parts of SF city are more dangerous. 
 ![](https://github.com/ahmadika/SF_Crime/blob/master/SF_Map.png?raw=true)
+https://github.com/ahmadika/SF_Crime/blob/master/map.html
