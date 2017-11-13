@@ -2,6 +2,15 @@ Welcome to the SF_Crime wiki!
 
 Here are the visualizations I provided using Seaborn and Folium packages for SF Crime Data:
 
+A. Frequency of All Crime Categories using Interactive D3.js:
+This interactive d3 visualization shows the frequency of crimes in each category. The frequency results are exported in a JSON file where frequency number will determine the size of circles so that the user can visually observe the differences. Here are screenshots in which all crimes and zoomed theft crime class are shown:
+
+![](https://github.com/ahmadika/SF_Crime/blob/master/D3_Visualizations/All%20Crimes.png?raw=true)
+ 
+and here we zoomed into theft crime class:
+![Classified Theft Crimes](https://github.com/ahmadika/SF_Crime/blob/master/D3_Visualizations/Classified%20Theft%20Crimes.png?raw=true)
+
+
 A. Histogram of Number of Crimes in Each Day:
 Here we can see that most of the crimes happen on Fridays while Sunday is the safest days on average.
 ![](https://github.com/ahmadika/SF_Crime/blob/master/Days_CrimeNumber_Hist.png?raw=true)
